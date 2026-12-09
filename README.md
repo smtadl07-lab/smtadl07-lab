@@ -12,7 +12,7 @@
 🎓 Student at Aljeel Aljadeed University 🏛️.
 🛠️ Currently mastering C++, Algorithms, and Problem Solving to build a strong technical foundation.
 🌱 Learning about efficient designs for scalable systems
-🌟 My gool to be  Full-Stack Developer .
+
 </pre>
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" alt="divider">
